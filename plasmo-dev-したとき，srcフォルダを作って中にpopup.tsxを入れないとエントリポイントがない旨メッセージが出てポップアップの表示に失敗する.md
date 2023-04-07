@@ -1,0 +1,1 @@
+[Using the src directory for source code](https://docs.plasmo.com/framework/customization/src)をしなくても動作するようである
